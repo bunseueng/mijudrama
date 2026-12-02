@@ -4,13 +4,6 @@
 
 **A modern platform for discovering, tracking, rating, and discussing Asian drama, donghua, and manhua.**
 
-[![Next.js](https://img.shields.io/badge/framework-Next.js_15-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![React](https://img.shields.io/badge/ui-React_19-61DAFB?logo=react&logoColor=black)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/language-TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/styling-Tailwind_CSS_4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![Prisma](https://img.shields.io/badge/orm-Prisma_6-2D3748?logo=prisma&logoColor=white)](https://www.prisma.io)
-[![MongoDB](https://img.shields.io/badge/database-MongoDB_Atlas-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/atlas)
-[![better-auth](https://img.shields.io/badge/auth-better--auth-000000)](https://www.better-auth.com)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Status](https://img.shields.io/badge/status-beta-orange)
 
@@ -30,21 +23,12 @@
 - **Track** — personal watchlist (want / watching / watched), 1–10 ratings + written reviews, and custom public lists.
 - **Donghua & Manhua** — AniList-powered directory with **live next-episode countdowns**, legal "where to watch / where to read" links, seasons, staff, characters, and recommendations.
 - **Community** — threaded comments, a discussion **forum**, character search, and per-title community stats.
-- **Editorial blog** — a custom Lexical rich-text editor, drama review posts, and people/actor profiles with filmographies.
-- **Polish** — dark mode, SEO-first rendering (ISR, structured data, sitemaps), and an accessible, responsive UI.
+- **Editorial blog** — a custom rich-text editor, drama review posts, and people/actor profiles with filmographies.
+- **Polish** — dark mode, SEO-first rendering, and an accessible, responsive UI.
 
-## 🛠 Tech Stack
+## 📚 Data Sources
 
-| Area | Technology |
-|---|---|
-| Framework | Next.js 15 (App Router, Turbopack) · React 19 |
-| Language | TypeScript |
-| Styling | Tailwind CSS 4 · Radix UI |
-| Database | Prisma 6 + MongoDB (Atlas) |
-| Auth | better-auth (email/password, Google, 2FA, admin) |
-| Infra | Upstash Redis · Cloudinary + Cloudflare R2 · Resend |
-| Testing | Vitest · Playwright + Lighthouse |
-| Data | TMDB · AniList · Wikidata |
+Metadata is aggregated from [TheTVDB](https://thetvdb.com), [AniList](https://anilist.co), [TVmaze](https://www.tvmaze.com) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Wikidata](https://www.wikidata.org) and [Wikipedia](https://www.wikipedia.org), plus community contributions. MijuDrama does not host, upload, or stream any video — every "Where to watch" link goes to official, legal platforms (Viki, iQIYI, Netflix, WeTV, YouTube).
 
 ## 📸 Screenshots
 
@@ -64,7 +48,7 @@ Every content type has a directory **listing** and a rich **detail** page.
 
 #### Movies
 
-| Listing | Detail — _Big World (2024)_ |
+| Listing | Detail — _The Shadow's Edge (2025)_ |
 |---|---|
 | ![Movie listing](assets/screenshots/movie-list.png) | ![Movie detail](assets/screenshots/movie-detail.png) |
 
@@ -92,7 +76,7 @@ Every content type has a directory **listing** and a rich **detail** page.
 |---|---|
 | ![People listing](assets/screenshots/people-list.png) | ![Person detail](assets/screenshots/person-detail.png) |
 
-| Character search | Character — _Wuxian Wei_ |
+| Character search | Character — _Xie Lian_ |
 |---|---|
 | ![Characters listing](assets/screenshots/characters-list.png) | ![Character detail](assets/screenshots/character-detail.png) |
 
@@ -101,6 +85,10 @@ Every content type has a directory **listing** and a rich **detail** page.
 | Forum | Updates | Blog |
 |---|---|---|
 | ![Forum](assets/screenshots/forum.png) | ![Updates](assets/screenshots/updates.png) | ![Blog](assets/screenshots/blog.png) |
+
+| Fan Rankings | Trailers |
+|---|---|
+| ![Fan rankings](assets/screenshots/fan-rankings.png) | ![Trailers](assets/screenshots/trailers.png) |
 
 <!-- Screenshots live in assets/screenshots/ — see that folder's README for the full list. -->
 
